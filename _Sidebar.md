@@ -1,0 +1,4 @@
+CHUJ
+WAM
+W
+DUPSKO
