@@ -1,1 +1,0 @@
-# A chuj go wie
